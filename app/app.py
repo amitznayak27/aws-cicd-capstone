@@ -3,7 +3,7 @@ from flask import Flask, render_template, jsonify
 
 app = Flask(__name__)
 
-APP_VERSION = "1.0"
+APP_VERSION = "1.1"
 
 employees = [
     {"id": 1, "name": "Amit", "department": "IT"},
